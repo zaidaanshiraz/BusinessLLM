@@ -1,0 +1,28 @@
+# Streamlit Theme Configuration - Minimalist ChatGPT-Style Theme
+
+[theme]
+# Subtle accent color (muted blue)
+primaryColor = "#4A90E2"
+
+# Clean white background
+backgroundColor = "#FFFFFF"
+
+# Light gray for cards/containers
+secondaryBackgroundColor = "#F9F9F9"
+
+# Dark text for readability
+textColor = "#202020"
+
+# Clean sans-serif font
+font = "sans serif"
+
+[server]
+# Enable file watcher for development
+fileWatcherType = "auto"
+
+# Max upload size (for PDFs)
+maxUploadSize = 200
+
+[browser]
+# Gather usage stats
+gatherUsageStats = false

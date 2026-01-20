@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and traces (may contain sensitive data)
+logs/traces/
+logs/chat_history.json
+logs/cache/
+*.log
+
+# Data
+chroma_db/
+embeddings/
+data/raw_pdfs/*.pdf
+models/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+temp_audio.wav
+*.tmp

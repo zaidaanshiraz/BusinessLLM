@@ -1,0 +1,234 @@
+Business Intelligence and 
+Analytics and Data Visualization 
+for Efficient Business 
+Management
+Some people will be using 
+Business Intelligence without 
+even knowing it.
+- Kurt Schlegel
+
+What is Business Intelligence?
+Data Collection Data Integration Data Analysis Presentation
+T echnology Application Practices
+USED FOR
+
+Business Intelligence is not just about 
+turning data into information, rather 
+organizations need that data to impact 
+how their business operates and 
+responds to the changing marketplace.
+- Gerald Cohen
+Why Business Intelligence?
+Helps in defining growth strategies
+Gaining insights from huge data sets
+Better decision making leading to higher revenue
+Better understanding of customers
+Competitive advantage
+
+uncover 
+opportunities in 
+your own 
+operations that 
+drive efficiency 
+in both revenue 
+and costs
+historical 
+data
+to estimate 
+how changes 
+affect you
+predictive 
+analytics
+to inform an
+d speed 
+up your 
+decision-
+making 
+process.
+coherent 
+and 
+consistent 
+tools
+Business Intelligence Process 
+Business Intelligence functions
+Reporting Data Mining
+Process Mining Complex event 
+processing
+Business 
+Performance
+T ext Mining
+Predictive 
+Analysis
+Prescriptive 
+Analysis
+Descriptive 
+Analysis
+Descriptive Analytics
+What has occurred? 
+Predictive Analytics
+What will occur? 
+Prescriptive Analytics
+What should occur? 
+Business Intelligence vs Business Analytics
+Business Intelligence
+• Deals with what happened 
+in the past and how it 
+happened leading up to the 
+present moment.
+• It identifies big trends and 
+patterns without digging 
+too much into the why’sor 
+predicting the future.
+Business Analytics
+• Deals with the why’sof 
+what happened in the past 
+by breaking it down into 
+contributing factors.
+• It uses these why’sto make 
+predictions of what will 
+happen in the future.
+Business 
+Intelligence
+Business 
+Analytics
+Descriptive analytics: Creates 
+summary of historical data to 
+visualize
+Business Intelligence vs Business Analytics
+Diagnostic analytics: Determines 
+the source of issues discovered by 
+Descriptive analytics
+Predictive analytics: Makes 
+predictions based on collected 
+data
+Prescriptive analytics: Offers 
+solutions for issues found by 
+descriptive analytics
+
+Master Data 
+Management
+BI Competency Centers
+Pervasive BI
+Advanced Data 
+VisualizationBI Governance
+SaaS
+Open Source 
+BI Software
+Data 
+Appliances
+Predictive 
+Analytics
+Rules Engines
+BI Based 
+Organizations
+Real Time BI
+Big Data
+BI 2.0  
+Software BI Search
+Hadoop/MapReduce
+Mobile 
+BI
+Event 
+Analytics
+BI in the 
+Cloud
+In-Memory 
+Analytics
+Columnar 
+Databases
+Text 
+Analytics
+Data Scientists
+Agile
+Importance of Data 
+Driven Insights in 
+Effective Decision 
+Making
+The goal is to turn data into 
+information, and information 
+into insight.
+- Carly Fiorina
+
+Act today for better results tomorrow
+Early View Customer first Data vs. Gut Identify pattern
+Any Guesses?
+Information is the oil of the 
+21st century, and analytics 
+is the combustion engine.
+c
+- Peter Sondergaard
+Data will talk if you're willing to listen!
+Step 2Step 1
+Step 3Step 4
+•Dummy data that talks about a bank’s customers
+•T ool used: Power BI
+•4 steps to represent our data and analyze
+•Unfolding the advantages of Data Driven Insights
+Hypothesis
+Step 1: Understanding the data
+
+Step 2: Re-arranging the data
+
+Step 3: Analysing the data
+Geographical concentration
+Distribution by Balance
+Distribution by Age18+
+Distribution by Gender
+Distribution by Profession
+
+Step 4: Representation of data
+Act today for better results tomorrow
+Early View Customer first Data vs. Gut Identify pattern
+• React in advance
+• Act swiftly
+• Plan better
+• Mitigate risk
+• Changing 
+customer needs
+• Enhanced 
+servicing
+• Dynamic 
+environment
+• Analysis vs. 
+Instincts
+• Connecting the 
+dots
+• Understanding 
+the linkages
+Data visualization tools
+T ableau Power BI Qlik BI
+Ease of 
+use
+Very intuitive and 
+user friendly (Non 
+technical users can 
+use easily)  
+User friendly –
+Knowledge of 
+Microsoft Excel is 
+enough
+Easy to learn for 
+people with Data 
+Science 
+background
+Free 
+version
+Tableau Public is 
+free, Tableau 
+Server is licensed.
+Qlik Personal is 
+free, Qlik Sense is 
+paid
+Advantage
+Inexpensive, 
+complex visuals 
+are easy to create
+Desktop version is 
+free, Power BI Pro 
+is pay per month
+Flexibility to create 
+custom visuals 
+gives it an edge 
+Provide deep 
+range analytics and 
+dataset support
